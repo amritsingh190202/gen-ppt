@@ -1,0 +1,23 @@
+# Core PowerPoint generation
+python-pptx>=0.6.21
+
+# SVG parsing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# LLM providers
+openai>=1.0.0
+anthropic>=0.20.0
+
+# CLI framework
+click>=8.1.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Document readers
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+
+# Terminal colors
+colorama>=0.4.6

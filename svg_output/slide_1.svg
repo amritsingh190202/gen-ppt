@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Dark background -->
+  <rect x="0" y="0" width="1920" height="1080" fill="#0D1117"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1920" height="6" fill="#1A73E8"/>
+
+  <!-- Title -->
+  <text x="960" y="300" font-size="72" font-family="Arial" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Welcome to gen-ppt</text>
+
+  <!-- Subtitle -->
+  <text x="960" y="400" font-size="32" font-family="Arial" fill="#8B949E" text-anchor="middle">AI-Powered Native PowerPoint Generation</text>
+
+  <!-- Feature card 1 -->
+  <rect x="140" y="520" width="480" height="280" rx="16" fill="#161B22"/>
+  <circle cx="220" cy="600" r="24" fill="#1A73E8"/>
+  <text x="270" y="610" font-size="28" font-family="Arial" font-weight="bold" fill="#FFFFFF">Native Shapes</text>
+  <text x="180" y="680" font-size="20" font-family="Arial" fill="#8B949E">
+    <tspan x="180" dy="0">Every element is editable</tspan>
+    <tspan x="180" dy="32">directly in PowerPoint</tspan>
+  </text>
+
+  <!-- Feature card 2 -->
+  <rect x="720" y="520" width="480" height="280" rx="16" fill="#161B22"/>
+  <circle cx="800" cy="600" r="24" fill="#00BFA6"/>
+  <text x="850" y="610" font-size="28" font-family="Arial" font-weight="bold" fill="#FFFFFF">AI Designed</text>
+  <text x="760" y="680" font-size="20" font-family="Arial" fill="#8B949E">
+    <tspan x="760" dy="0">GPT-4o or Claude designs</tspan>
+    <tspan x="760" dy="32">professional slide layouts</tspan>
+  </text>
+
+  <!-- Feature card 3 -->
+  <rect x="1300" y="520" width="480" height="280" rx="16" fill="#161B22"/>
+  <circle cx="1380" cy="600" r="24" fill="#4F46E5"/>
+  <text x="1430" y="610" font-size="28" font-family="Arial" font-weight="bold" fill="#FFFFFF">Multi-Format</text>
+  <text x="1340" y="680" font-size="20" font-family="Arial" fill="#8B949E">
+    <tspan x="1340" dy="0">Reads PDF, DOCX, TXT</tspan>
+    <tspan x="1340" dy="32">and Markdown files</tspan>
+  </text>
+
+  <!-- Divider -->
+  <line x1="140" y1="920" x2="1780" y2="920" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Footer -->
+  <text x="960" y="980" font-size="16" font-family="Arial" fill="#484F58" text-anchor="middle">gen-ppt v1.0 | SVG to PPTX Pipeline</text>
+</svg>

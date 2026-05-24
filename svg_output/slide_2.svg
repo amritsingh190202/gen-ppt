@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Dark background -->
+  <rect x="0" y="0" width="1920" height="1080" fill="#0D1117"/>
+
+  <!-- Section accent bar -->
+  <rect x="100" y="100" width="6" height="80" fill="#1A73E8"/>
+
+  <!-- Section title -->
+  <text x="140" y="160" font-size="48" font-family="Arial" font-weight="bold" fill="#FFFFFF">How It Works</text>
+
+  <!-- Step 1 -->
+  <rect x="140" y="260" width="500" height="300" rx="12" fill="#161B22"/>
+  <text x="390" y="330" font-size="56" font-family="Arial" font-weight="bold" fill="#1A73E8" text-anchor="middle">01</text>
+  <text x="390" y="390" font-size="24" font-family="Arial" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Upload Document</text>
+  <text x="390" y="440" font-size="18" font-family="Arial" fill="#8B949E" text-anchor="middle">
+    <tspan x="390" dy="0">PDF, DOCX, TXT, or Markdown</tspan>
+    <tspan x="390" dy="28">files are supported</tspan>
+  </text>
+
+  <!-- Arrow -->
+  <polygon points="690,410 730,390 730,430" fill="#30363D"/>
+
+  <!-- Step 2 -->
+  <rect x="780" y="260" width="500" height="300" rx="12" fill="#161B22"/>
+  <text x="1030" y="330" font-size="56" font-family="Arial" font-weight="bold" fill="#00BFA6" text-anchor="middle">02</text>
+  <text x="1030" y="390" font-size="24" font-family="Arial" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AI Generates SVGs</text>
+  <text x="1030" y="440" font-size="18" font-family="Arial" fill="#8B949E" text-anchor="middle">
+    <tspan x="1030" dy="0">LLM designs each slide</tspan>
+    <tspan x="1030" dy="28">as precise SVG markup</tspan>
+  </text>
+
+  <!-- Arrow -->
+  <polygon points="1330,410 1370,390 1370,430" fill="#30363D"/>
+
+  <!-- Step 3 -->
+  <rect x="1420" y="260" width="380" height="300" rx="12" fill="#161B22"/>
+  <text x="1610" y="330" font-size="56" font-family="Arial" font-weight="bold" fill="#4F46E5" text-anchor="middle">03</text>
+  <text x="1610" y="390" font-size="24" font-family="Arial" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Native PPTX</text>
+  <text x="1610" y="440" font-size="18" font-family="Arial" fill="#8B949E" text-anchor="middle">
+    <tspan x="1610" dy="0">Converted to editable</tspan>
+    <tspan x="1610" dy="28">PowerPoint shapes</tspan>
+  </text>
+
+  <!-- Bottom stats bar -->
+  <rect x="140" y="700" width="1640" height="120" rx="12" fill="#161B22"/>
+
+  <!-- Stat items -->
+  <text x="380" y="775" font-size="36" font-family="Arial" font-weight="bold" fill="#1A73E8" text-anchor="middle">7</text>
+  <text x="380" y="810" font-size="16" font-family="Arial" fill="#8B949E" text-anchor="middle">SVG Elements</text>
+
+  <line x1="620" y1="730" x2="620" y2="800" stroke="#30363D" stroke-width="1"/>
+
+  <text x="960" y="775" font-size="36" font-family="Arial" font-weight="bold" fill="#00BFA6" text-anchor="middle">4</text>
+  <text x="960" y="810" font-size="16" font-family="Arial" fill="#8B949E" text-anchor="middle">Input Formats</text>
+
+  <line x1="1200" y1="730" x2="1200" y2="800" stroke="#30363D" stroke-width="1"/>
+
+  <text x="1440" y="775" font-size="36" font-family="Arial" font-weight="bold" fill="#4F46E5" text-anchor="middle">2</text>
+  <text x="1440" y="810" font-size="16" font-family="Arial" fill="#8B949E" text-anchor="middle">LLM Providers</text>
+
+  <!-- Footer -->
+  <line x1="140" y1="940" x2="1780" y2="940" stroke="#30363D" stroke-width="1"/>
+  <text x="960" y="1000" font-size="16" font-family="Arial" fill="#484F58" text-anchor="middle">gen-ppt v1.0 | Slide 2 of 2</text>
+</svg>
