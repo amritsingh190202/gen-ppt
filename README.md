@@ -393,5 +393,6 @@ This project is provided as-is for educational and personal use.
   <strong>Built with ❤️ using Python, python-pptx, and AI</strong><br>
   <em>Every shape is native. Every text is editable. No flat images.</em>
 </p>
-#   g e n - p p t  
+#   g e n - p p t 
+ 
  
